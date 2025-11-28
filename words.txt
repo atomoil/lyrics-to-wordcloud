@@ -1,0 +1,6 @@
+Place
+your lyrics
+in this file
+each line
+becomes
+a different wordcloud

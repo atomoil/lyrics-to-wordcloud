@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "node-wordcloud": "^0.0.2"
+  },
+  "name": "lyrics-to-wordcloud",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
